@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>No importa cuánto pase, te amo ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#ffe0ec,#fff5f7);
+overflow-x:hidden;
+color:#5a2942;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+position:relative;
+}
+
+header h1{
+font-family:'Dancing Script',cursive;
+font-size:5rem;
+color:#ff4d88;
+animation:latido 1.5s infinite;
+}
+
+header p{
+max-width:700px;
+font-size:1.2rem;
+margin-top:20px;
+}
+
+@keyframes latido{
+50%{
+transform:scale(1.08);
+}
+}
+
+.boton{
+margin-top:30px;
+padding:15px 35px;
+background:#ff4d88;
+color:white;
+border:none;
+border-radius:40px;
+cursor:pointer;
+font-size:1rem;
+}
+
+section{
+padding:80px 10%;
+}
+
+.tarjeta{
+background:white;
+padding:40px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:#ff4d88;
+}
+
+.foto{
+display:flex;
+justify-content:center;
+margin-top:30px;
+}
+
+.foto img{
+width:320px;
+max-width:100%;
+border-radius:25px;
+box-shadow:0 0 25px rgba(0,0,0,.2);
+}
+
+.carta{
+font-size:1.15rem;
+line-height:2;
+text-align:justify;
+}
+
+.contador{
+text-align:center;
+font-size:2rem;
+margin-top:20px;
+color:#ff4d88;
+}
+
+.apoyo{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.causa{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.contacto{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+input,textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+iframe{
+width:100%;
+height:350px;
+border:none;
+border-radius:20px;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:#ffb3cc;
+}
+
+.corazon{
+position:fixed;
+top:-20px;
+color:red;
+font-size:22px;
+animation:caer linear forwards;
+}
+
+@keyframes caer{
+to{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+
+@media(max-width:768px){
+.contacto{
+grid-template-columns:1fr;
+}
+
+header h1{
+font-size:3rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>No importa cuánto pase, te amo ❤️</h1>
+
+<p>
+Hay sentimientos que no desaparecen con el tiempo.
+Esta página existe porque algunas historias merecen
+quedar escritas para siempre.
+</p>
+
+<button class="boton"
+onclick="document.getElementById('carta').scrollIntoView({behavior:'smooth'})">
+Leer Carta
+</button>
+
+</header>
+
+<section id="carta">
+
+<div class="tarjeta">
+
+<h2>Para Xavier 💌</h2>
+
+<div class="foto">
+<img src="foto.jpg" alt="Nosotros">
+</div>
+
+<br>
+
+<p class="carta">
+
+Xavier,
+
+No sé si alguna vez leerás estas palabras, pero necesitaba escribirlas.
+
+A veces las personas se alejan, las circunstancias cambian y el silencio ocupa lugares donde antes existían conversaciones infinitas.
+
+Sin embargo, hay algo que no ha cambiado: el cariño que guardo por ti.
+
+No escribo esto para presionarte ni para pedirte nada.
+Lo hago porque quería que existiera un rincón donde quedara guardado lo que siento.
+
+Aún recuerdo nuestras risas, nuestros momentos y la forma en que lograbas iluminar mis días.
+
+Quizás el tiempo siga pasando.
+Quizás nuestros caminos continúen separados.
+
+Pero mientras exista este pequeño espacio en internet,
+también existirá la prueba de que hubo alguien que te quiso profundamente.
+
+No importa cuánto pase...
+
+Te amo.
+
+❤️
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="tarjeta">
+
+<h2>Tiempo que llevo esperándote ⏳</h2>
+
+<div id="contador" class="contador"></div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Apoya la causa ❤️</h2>
+
+<div class="apoyo">
+
+<div class="causa">
+<h3>Un mensaje de esperanza</h3>
+<p>
+Porque el amor también merece una oportunidad.
+</p>
+</div>
+
+<div class="causa">
+<h3>Creer en los reencuentros</h3>
+<p>
+Las historias bonitas a veces toman más tiempo.
+</p>
+</div>
+
+<div class="causa">
+<h3>Nunca olvidar</h3>
+<p>
+Los recuerdos importantes siempre permanecen.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Contacto 📍</h2>
+
+<div class="contacto">
+
+<div>
+
+<input type="text" placeholder="Nombre">
+
+<input type="email" placeholder="Correo">
+
+<textarea rows="6"
+placeholder="Escribe tu mensaje"></textarea>
+
+<button class="boton">
+Enviar
+</button>
+
+</div>
+
+<div>
+
+<iframe
+src="https://maps.google.com/maps?q=Guayaquil&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+❤️ No importa cuánto pase, te amo ❤️
+
+</footer>
+
+<script>
+
+const inicio = new Date("2025-01-01");
+
+function actualizar(){
+
+const hoy = new Date();
+
+const dias =
+Math.floor((hoy-inicio)/(1000*60*60*24));
+
+document.getElementById("contador").innerHTML =
+dias + " días";
+}
+
+actualizar();
+
+setInterval(()=>{
+
+const corazon =
+document.createElement("div");
+
+corazon.className="corazon";
+
+corazon.innerHTML="❤️";
+
+corazon.style.left=
+Math.random()*100+"vw";
+
+corazon.style.animationDuration=
+(Math.random()*4+3)+"s";
+
+document.body.appendChild(corazon);
+
+setTimeout(()=>{
+corazon.remove();
+},7000);
+
+},350);
+
+</script>
+
+</body>
+</html>
